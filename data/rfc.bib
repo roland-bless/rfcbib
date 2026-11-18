@@ -197202,7 +197202,7 @@ url="https://www.rfc-editor.org/rfc/rfc8745.txt",
   institution="RFC Editor",
   organization="RFC Editor",
   address="Fremont, CA, USA",
-    note="Updated by RFC 9800",
+    note="Updated by RFCs 9800, 10094",
 url="https://www.rfc-editor.org/rfc/rfc8754.txt",
   key="RFC 8754",
   abstract={
@@ -217041,7 +217041,8 @@ url="https://www.rfc-editor.org/rfc/rfc9604.txt",
   institution="RFC Editor",
   organization="RFC Editor",
   address="Fremont, CA, USA",
-  url="https://www.rfc-editor.org/rfc/rfc9605.txt",
+    note="Updated by RFC 10079",
+url="https://www.rfc-editor.org/rfc/rfc9605.txt",
   key="RFC 9605",
   abstract={
       This document describes the Secure Frame (SFrame) end-to-end encryption and authentication mechanism for media frames in a multiparty conference call, in which central media servers (Selective Forwarding Units or SFUs) can access the media metadata needed to make forwarding decisions without having access to the actual media.
@@ -227396,6 +227397,29 @@ implementations to interoperate with each other.
   doi="10.17487/RFC10078",
   }
 
+@misc{rfc10079,
+  author="R. Barnes and E. Omara and A. Rosenberg",
+  title="{Updates to the SFrame Cipher Suites Registry}",
+  howpublished="RFC 10079 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10079",
+  year=2026,
+  month=nov,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10079.txt",
+  key="RFC 10079",
+  abstract={
+      This document addresses two omissions in the Secure Frame (SFrame) protocol specification. First, the definition of the IANA ``SFrame Cipher Suites'' registry in RFC 9605 omits several important fields. This document updates the IANA registry by adding those fields and defining the contents of those fields for current entries. Second, the Authenticated Encryption with Associated Data (AEAD) construction based on AES-CTR and HMAC is defined only for the 128-bit security level. This document registers parallel constructions at the 256-bit security level.
+    },
+  keywords="SFrame, cryptography",
+  doi="10.17487/RFC10079",
+  }
+
 @misc{rfc10080,
   author="B. Billon and J. Levine",
   title="{Updated Use of the Expires Message Header Field}",
@@ -227487,5 +227511,29 @@ implementations to interoperate with each other.
       The Extensible Provisioning Protocol (EPP) includes features to add functionality by extending the protocol. It does not, however, describe how those extensions are maintained. This document describes a procedure for the registration and management of extensions to EPP, and it specifies a format for an IANA registry to record those extensions. This document obsoletes RFC 7451.
     },
   doi="10.17487/RFC10091",
+  }
+
+@misc{rfc10094,
+  author="A. Farrel and S. Krishnan",
+  title="{Clarifying Segment Routing over IPv6 (SRv6) Segment Identifier (SID) List Processing}",
+  howpublished="RFC 10094 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10094",
+  year=2026,
+  month=nov,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10094.txt",
+  key="RFC 10094",
+  abstract={
+      Segment Routing over IPv6 (SRv6) is the instantiation of Segment Routing (SR) on the IPv6 data plane. Segments are indicated by Segment Identifiers (SIDs). SRv6 utilizes the Segment Routing Header (SRH), an IPv6 extension header that includes a SID list indicating the sequence of segments and any additional processing to be performed.
+      This document updates RFC 8754 by clarifying the processing of SID list entries. It does not change any elements of the SRv6 architecture.
+    },
+  keywords="Segment Routing, SR, Segment Identifier, SID, IPv6, Segment Routing Header, SRH",
+  doi="10.17487/RFC10094",
   }
 
