@@ -194378,7 +194378,8 @@ url="https://www.rfc-editor.org/rfc/rfc8624.txt",
   institution="RFC Editor",
   organization="RFC Editor",
   address="Fremont, CA, USA",
-  url="https://www.rfc-editor.org/rfc/rfc8630.txt",
+    note="Updated by RFC 10097",
+url="https://www.rfc-editor.org/rfc/rfc8630.txt",
   key="RFC 8630",
   abstract={
       This document defines a Trust Anchor Locator (TAL) for the Resource Public Key Infrastructure (RPKI). The TAL allows Relying Parties in the RPKI to download the current Trust Anchor (TA) Certification Authority (CA) certificate from one or more locations and verify that the key of this self-signed certificate matches the key on the TAL. Thus, Relying Parties can be configured with TA keys but can allow these TAs to change the content of their CA certificate. In particular, it allows TAs to change the set of IP Address Delegations and/or Autonomous System Identifier Delegations included in the extension(s) (RFC 3779) of their certificate.
@@ -197713,7 +197714,8 @@ issn="2070-1721",
   institution="RFC Editor",
   organization="RFC Editor",
   address="Fremont, CA, USA",
-  url="https://www.rfc-editor.org/rfc/rfc8776.txt",
+    note="Obsoleted by RFC 10056",
+url="https://www.rfc-editor.org/rfc/rfc8776.txt",
   key="RFC 8776",
   abstract={
       This document defines a collection of common data types and groupings in YANG data modeling language.  These derived common types and groupings are intended to be imported by modules that model Traffic Engineering (TE) configuration and state capabilities.
@@ -227183,6 +227185,53 @@ implementations to interoperate with each other.
   doi="10.17487/RFC10055",
   }
 
+@misc{rfc10056,
+  author="I. Busi and A. Guo and X. Liu and T. Saad and I. Bryskin",
+  title="{Common YANG Data Types for Traffic Engineering}",
+  howpublished="RFC 10056 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10056",
+  year=2026,
+  month=nov,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10056.txt",
+  key="RFC 10056",
+  abstract={
+      This document defines a collection of commonly used Traffic Engineering (TE) specific data types, identities, and groupings in YANG data modeling language. These derived common data types, identities, and groupings are intended to be imported by other modules that model configuration and state for TE constructs, such as TE topologies, TE tunnels, TE policies, TE paths, TE Label Switched Paths (LSPs), and TE interfaces.
+      This document obsoletes RFC 8776.
+    },
+  keywords="YANG, Traffic Engineering, TE, Label Switched Path, LSP",
+  doi="10.17487/RFC10056",
+  }
+
+@misc{rfc10057,
+  author="T. Saad and R. Gandhi and X. Liu and V. P. Beeram and I. Bryskin",
+  title="{A YANG Data Model for Traffic Engineering Tunnels, Label Switched Paths, and Interfaces}",
+  howpublished="RFC 10057 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10057",
+  year=2026,
+  month=nov,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10057.txt",
+  key="RFC 10057",
+  abstract={
+      This document defines a YANG data model for the provisioning and management of Traffic Engineering (TE) tunnels, Label Switched Paths (LSPs), and interfaces. The model covers data pertinent to TE tunnels, TE LSPs, and TE interfaces that are independent of any technology or data plane encapsulation. The model is divided into two YANG modules that address both device-specific and device-independent data, supporting configuration, operational state, Remote Procedure Calls (RPCs), and event notifications.
+    },
+  keywords="YANG, Traffic Engineering, TE Tunnel, Label Switched Path, MPLS, RSVP-TE, Segment Routing, NETCONF",
+  doi="10.17487/RFC10057",
+  }
+
 @misc{rfc10063,
   author="S. Romijn and J. Snijders and E. Shryane and S. Konstantaras",
   title="{Near Real Time Mirroring (NRTM) Version 4}",
@@ -227535,5 +227584,28 @@ implementations to interoperate with each other.
     },
   keywords="Segment Routing, SR, Segment Identifier, SID, IPv6, Segment Routing Header, SRH",
   doi="10.17487/RFC10094",
+  }
+
+@misc{rfc10097,
+  author="J. Snijders and T. Buehler and T. de Kock",
+  title="{Tiebreaking Resource Public Key Infrastructure (RPKI) Trust Anchors}",
+  howpublished="RFC 10097 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10097",
+  year=2026,
+  month=nov,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10097.txt",
+  key="RFC 10097",
+  abstract={
+      A Trust Anchor (TA) in the Resource Public Key Infrastructure (RPKI) is represented by a self-signed X.509 Certification Authority (CA) certificate. Over time, Relying Parties (RPs) may have acquired multiple different issuances of valid TA certificates from the same TA operator. This document specifies a tiebreaking scheme to be used by RPs to select one TA certificate for certification path validation. This document updates RFC 8630.
+    },
+  keywords="RPKI, Routing Security, BGP, X.509",
+  doi="10.17487/RFC10097",
   }
 
