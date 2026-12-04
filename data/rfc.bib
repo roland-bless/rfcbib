@@ -180792,7 +180792,7 @@ url="https://www.rfc-editor.org/rfc/rfc8037.txt",
   institution="RFC Editor",
   organization="RFC Editor",
   address="Fremont, CA, USA",
-    note="Updated by RFC 8527",
+    note="Updated by RFCs 8527, 10099",
 url="https://www.rfc-editor.org/rfc/rfc8040.txt",
   key="RFC 8040",
   abstract={
@@ -192038,7 +192038,8 @@ url="https://www.rfc-editor.org/rfc/rfc8525.txt",
   institution="RFC Editor",
   organization="RFC Editor",
   address="Fremont, CA, USA",
-  url="https://www.rfc-editor.org/rfc/rfc8526.txt",
+    note="Updated by RFC 10099",
+url="https://www.rfc-editor.org/rfc/rfc8526.txt",
   key="RFC 8526",
   abstract={
       This document extends the Network Configuration Protocol (NETCONF) defined in RFC 6241 in order to support the Network Management Datastore Architecture (NMDA) defined in RFC 8342.
@@ -227840,6 +227841,32 @@ implementations to interoperate with each other.
     },
   keywords="RPKI, Routing Security, BGP, X.509",
   doi="10.17487/RFC10097",
+  }
+
+@misc{rfc10099,
+  author="Q. {Ma (Ed.)} and Q. Wu and B. {Lengyel (Ed.)} and H. Li",
+  title="{YANG Metadata Annotation for the Immutable Flag}",
+  howpublished="RFC 10099 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10099",
+  year=2026,
+  month=dec,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10099.txt",
+  key="RFC 10099",
+  abstract={
+      This document defines a mechanism to formally document an existing behavior, implemented by servers of YANG-driven network management protocols (e.g., the Network Configuration Protocol (NETCONF) and RESTCONF), on the immutability of some system-provided nodes, using a YANG metadata annotation called ``immutable'' to flag which nodes are immutable.
+      Clients may use ``immutable'' annotations provided by the server to know beforehand why certain otherwise valid configuration requests will cause the server to return an error.
+      The immutable flag is descriptive, documenting an existing behavior, not prescriptive, dictating server behaviors.
+      This document updates RFCs 8040 and 8526.
+    },
+  keywords="immutable flag, system configuration",
+  doi="10.17487/RFC10099",
   }
 
 @misc{rfc10102,
