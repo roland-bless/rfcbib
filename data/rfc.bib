@@ -138306,7 +138306,18 @@ url="https://www.rfc-editor.org/rfc/rfc6176.txt",
   url="https://www.rfc-editor.org/rfc/rfc6178.txt",
   key="RFC 6178",
   abstract={
-      This document specifies how Label Edge Routers (LERs) should behave when determining whether to MPLS encapsulate an IPv4 packet with header options.  Lack of a formal standard has resulted in different LER forwarding behaviors for IPv4 packets with header options despite being associated with a prefix-based Forwarding Equivalence Class (FEC).  IPv4 option packets that belong to a prefix-based FEC, yet are forwarded into an IPv4/MPLS network without being MPLS- encapsulated, present a security risk against the MPLS infrastructure.  Further, LERs that are unable to MPLS encapsulate IPv4 packets with header options cannot operate in certain MPLS environments.  While this newly defined LER behavior is mandatory to implement, it is optional to invoke. [STANDARDS-TRACK]
+      This document specifies how Label Edge Routers (LERs) should behave
+when determining whether to MPLS encapsulate an IPv4 packet with
+header options.  Lack of a formal standard has resulted in different
+LER forwarding behaviors for IPv4 packets with header options despite
+being associated with a prefix-based Forwarding Equivalence Class
+(FEC).  IPv4 option packets that belong to a prefix-based FEC, yet
+are forwarded into an IPv4/MPLS network without being MPLS-
+encapsulated, present a security risk against the MPLS
+infrastructure.  Further, LERs that are unable to MPLS encapsulate
+IPv4 packets with header options cannot operate in certain MPLS
+environments.  While this newly defined LER behavior is mandatory to
+implement, it is optional to invoke.  [STANDARDS-TRACK]
     },
   keywords="FEC, MPLS, LER, Security, DoS",
   doi="10.17487/RFC6178",
@@ -170866,7 +170877,18 @@ url="https://www.rfc-editor.org/rfc/rfc7601.txt",
   url="https://www.rfc-editor.org/rfc/rfc7611.txt",
   key="RFC 7611",
   abstract={
-      Under certain conditions, it is desirable for a Border Gateway Protocol (BGP) route reflector to be able to modify the Route Target (RT) list of a Virtual Private Network (VPN) route that the route reflector distributes, enabling the route reflector to control how a route originated within one VPN Routing and Forwarding table (VRF) is imported into other VRFs.  This technique works effectively as long as the VRF that exports the route is not on the same Provider Edge (PE) router as the VRF(s) that imports the route.  However, due to the constraints of BGP, it does not work if the two are on the same PE.  This document describes a modification to BGP allowing this technique to work when the VRFs are on the same PE and to be used in a standard manner throughout an autonomous system.
+      Under certain conditions, it is desirable for a Border Gateway
+Protocol (BGP) route reflector to be able to modify the Route Target
+(RT) list of a Virtual Private Network (VPN) route that the route
+reflector distributes, enabling the route reflector to control how a
+route originated within one VPN Routing and Forwarding table (VRF) is
+imported into other VRFs.  This technique works effectively as long
+as the VRF that exports the route is not on the same Provider Edge
+(PE) router as the VRF(s) that imports the route.  However, due to
+the constraints of BGP, it does not work if the two are on the same
+PE.  This document describes a modification to BGP allowing this
+technique to work when the VRFs are on the same PE and to be used in
+a standard manner throughout an autonomous system.
     },
   keywords="BGP, VPN, L3VPN, Extranet, Well-known, Reserved",
   doi="10.17487/RFC7611",
@@ -187905,7 +187927,8 @@ url="https://www.rfc-editor.org/rfc/rfc8342.txt",
   institution="RFC Editor",
   organization="RFC Editor",
   address="Fremont, CA, USA",
-  url="https://www.rfc-editor.org/rfc/rfc8347.txt",
+    note="Obsoleted by RFC 10096",
+url="https://www.rfc-editor.org/rfc/rfc8347.txt",
   key="RFC 8347",
   abstract={
       This document describes a data model for the Virtual Router Redundancy Protocol (VRRP).  Both versions 2 and 3 of VRRP are covered.
@@ -205683,8 +205706,28 @@ url="https://www.rfc-editor.org/rfc/rfc9112.txt",
   url="https://www.rfc-editor.org/rfc/rfc9117.txt",
   key="RFC 9117",
   abstract={
-      This document describes a modification to the validation procedure defined for the dissemination of BGP Flow Specifications. The dissemination of BGP Flow Specifications as specified in RFC 8955 requires that the originator of the Flow Specification match the originator of the best-match unicast route for the destination prefix embedded in the Flow Specification. For an Internal Border Gateway Protocol (iBGP) received route, the originator is typically a border router within the same autonomous system (AS). The objective is to allow only BGP speakers within the data forwarding path to originate BGP Flow Specifications. Sometimes it is desirable to originate the BGP Flow Specification from any place within the autonomous system itself, for example, from a centralized BGP route controller. However, the validation procedure described in RFC 8955 will fail in this scenario. The modification proposed herein relaxes the validation rule to enable Flow Specifications to be originated within the same autonomous system as the BGP speaker performing the validation. Additionally, this document revises the AS\_PATH validation rules so Flow Specifications received from an External Border Gateway Protocol (eBGP) peer can be validated when such a peer is a BGP route server.
-      This document updates the validation procedure in RFC 8955.
+      This document describes a modification to the validation procedure
+defined for the dissemination of BGP Flow Specifications.  The
+dissemination of BGP Flow Specifications as specified in RFC 8955
+requires that the originator of the Flow Specification match the
+originator of the best-match unicast route for the destination prefix
+embedded in the Flow Specification. For an Internal Border Gateway
+Protocol (iBGP) received route, the originator is typically a border
+router within the same autonomous system (AS).  The objective is to
+allow only BGP speakers within the data forwarding path to originate
+BGP Flow Specifications.  Sometimes it is desirable to originate the
+BGP Flow Specification from any place within the autonomous system
+itself, for example, from a centralized BGP route controller. 
+However, the validation procedure described in RFC 8955 will fail in
+this scenario.  The modification proposed herein relaxes the
+validation rule to enable Flow Specifications to be originated within
+the same autonomous system as the BGP speaker performing the
+validation.  Additionally, this document revises the AS\_PATH
+validation rules so Flow Specifications received from an External
+Border Gateway Protocol (eBGP) peer can be validated when such a peer
+is a BGP route server.  
+
+This document updates the validation procedure in RFC 8955.
     },
   keywords="BGP flowspec",
   doi="10.17487/RFC9117",
@@ -227818,6 +227861,34 @@ implementations to interoperate with each other.
     },
   keywords="Segment Routing, SR, Segment Identifier, SID, IPv6, Segment Routing Header, SRH",
   doi="10.17487/RFC10094",
+  }
+
+@misc{rfc10096,
+  author="A. {Lindem (Ed.)} and X. Liu and A. Kyparlis and R. Parikh and M. Zhang",
+  title="{A YANG Data Model for the Virtual Router Redundancy Protocol (VRRP)}",
+  howpublished="RFC 10096 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10096",
+  year=2026,
+  month=dec,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10096.txt",
+  key="RFC 10096",
+  abstract={
+      This document specifies a YANG data model for the Virtual Router
+   Redundancy Protocol (VRRP).  Both versions 2 and 3 of VRRP are
+   covered.
+      The VRRP terminology has been updated to conform to inclusive
+   language guidelines for IETF technologies.
+      This document obsoletes RFC 8347.
+    },
+  keywords="Network Management, Routing, YANG",
+  doi="10.17487/RFC10096",
   }
 
 @misc{rfc10097,
