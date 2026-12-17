@@ -227725,6 +227725,30 @@ implementations to interoperate with each other.
   doi="10.17487/RFC10084",
   }
 
+@misc{rfc10085,
+  author="J. Haas and W. Henderickx and A. Simpson",
+  title="{BGP Flow Specification Redirect-to-IP Action}",
+  howpublished="RFC 10085 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10085",
+  year=2026,
+  month=dec,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10085.txt",
+  key="RFC 10085",
+  abstract={
+      RFC 8955 defines an extension to BGP that allows for the dissemination of traffic Flow Specifications. The primary application for many network operators is the distribution of traffic filtering actions for Distributed Denial-of-Service (DDoS) mitigation. RFC 8955 also defines a redirect-to-VRF (Virtual Routing and Forwarding) action for policy-based forwarding. This mechanism can be difficult to use, particularly in networks without Layer 3 VPN infrastructure.
+      This document defines a new redirect-to-IP Flow Specification action that provides a simpler method of policy-based forwarding. The details of the action, including the IPv4 or IPv6 target address, are encoded in newly defined BGP extended communities (see RFC 4360).
+    },
+  keywords="bgp, flowspec",
+  doi="10.17487/RFC10085",
+  }
+
 @misc{rfc10086,
   author="Q. Wu and P. Liu and Q. Ma and W. Wang and Z. Niu",
   title="{Adaptive Subscription to YANG Notifications}",
@@ -227839,6 +227863,61 @@ implementations to interoperate with each other.
   doi="10.17487/RFC10091",
   }
 
+@misc{rfc10092,
+  author="A. Schwenkschuster and P. Kasselman and K. Burgin and M. Jenkins and B. Campbell and A. Parecki",
+  title="{OAuth Identity and Authorization Chaining Across Domains}",
+  howpublished="RFC 10092 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10092",
+  year=2026,
+  month=dec,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10092.txt",
+  key="RFC 10092",
+  abstract={
+      This specification describes a mechanism for preserving identity and
+   authorization information across trust domains that use the OAuth 2.0
+   Framework.  A JSON Web Token (JWT) authorization grant, obtained
+   through an intra-domain OAuth 2.0 Token Exchange, facilitates the
+   cross-domain acquisition of an access token.  The relevant identity
+   and authorization information is chained throughout the flow by being
+   conveyed in the respective artifacts exchanged at each step of the
+   process.  Chaining across multiple domains is achieved by using the
+   same protocol every time a trust domain boundary is crossed.
+    },
+  keywords="token exchange, JWT authorization grant, assertion, cross-domain, trust domain, identity chaining, authorization chaining, claims transcription, workload identity",
+  doi="10.17487/RFC10092",
+  }
+
+@misc{rfc10093,
+  author="B. {Decraene (Ed.)} and K. Kompella and S. Krier and S. Mohanty and J. {Scudder (Ed.)} and K. Wang and B. Wen",
+  title="{BGP Next Hop-Dependent Characteristics Attribute}",
+  howpublished="RFC 10093 (Proposed Standard)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10093",
+  year=2026,
+  month=dec,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10093.txt",
+  key="RFC 10093",
+  abstract={
+      RFC 5492 allows a BGP speaker to advertise its capabilities to a peer. When a route is propagated beyond the immediate peer, it is useful to allow certain characteristics to be conveyed further. In particular, it is useful to advertise forwarding-plane features.
+      This specification defines a BGP transitive attribute to carry such information: the Next Hop-Dependent Characteristics Attribute (NHC). Unlike the capabilities defined by RFC 5492, the characteristics conveyed in the NHC apply solely to the routes advertised by the BGP UPDATE that contains the particular NHC.
+    },
+  keywords="bgp, nhc",
+  doi="10.17487/RFC10093",
+  }
+
 @misc{rfc10094,
   author="A. Farrel and S. Krishnan",
   title="{Clarifying Segment Routing over IPv6 (SRv6) Segment Identifier (SID) List Processing}",
@@ -227938,6 +228017,29 @@ implementations to interoperate with each other.
     },
   keywords="immutable flag, system configuration",
   doi="10.17487/RFC10099",
+  }
+
+@misc{rfc10101,
+  author="W. Wang and A. Wang and H. Wang and G. Mishra and J. Dong",
+  title="{Virtual Private Network (VPN) Prefix Outbound Route Filter (ORF) for BGP-4}",
+  howpublished="RFC 10101 (Experimental)",
+  series="Internet Request for Comments",
+  type="RFC",
+  number="10101",
+  year=2026,
+  month=dec,
+  issn="2070-1721",
+  publisher="RFC Editor",
+  institution="RFC Editor",
+  organization="RFC Editor",
+  address="Fremont, CA, USA",
+  url="https://www.rfc-editor.org/rfc/rfc10101.txt",
+  key="RFC 10101",
+  abstract={
+      This document defines an experimental specification for a new type of Outbound Route Filter (ORF), known as the Virtual Private Network (VPN) Prefix ORF. The VPN Prefix ORF mechanism is applicable when VPN routes from different VPN Routing and Forwarding (VRF) instances are exchanged through a single shared Border Gateway Protocol (BGP) session. The purpose of the VPN Prefix ORF mechanism is to control the overload of VPN routes based on Route Distinguisher (RD), Route Target (RT), and other necessary routing information. This mechanism is applicable to intra-domain scenarios.
+    },
+  keywords="VPN Prefix ORF, VPN Prefix Quota, Intra-Domain, Sender, Receiver, VPN Prefix ORF Encoding",
+  doi="10.17487/RFC10101",
   }
 
 @misc{rfc10102,
